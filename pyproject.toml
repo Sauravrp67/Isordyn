@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=71,<82"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flowprobe"
+version = "0.1.0"
+description = "Numerical integration and RK2 stage placement in frozen SmolVLA"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.2.6"]
+
+[project.optional-dependencies]
+data = ["pandas>=2.2,<3", "pyarrow>=18,<23", "av==15.1.0", "huggingface-hub>=0.34,<2"]
+analysis = ["matplotlib==3.10.7", "Pillow>=10,<13", "av==15.1.0", "scipy==1.18.1"]
+model = [
+  "lerobot[smolvla] @ git+https://github.com/huggingface/lerobot.git@38b975c5bca0db0ce11a65705419cca001c6dafa",
+  "transformers==5.5.4",
+  "safetensors==0.6.2",
+]
+sim = ["hf-libero==0.1.4", "mujoco==3.3.7", "robosuite==1.4.0", "gymnasium==1.2.3", "av==15.1.0"]
+test = ["pytest==8.4.2"]
+dev = ["ruff==0.14.4"]
+
+[tool.setuptools]
+packages = ["configs"]
+py-modules = ["policy", "setup_assets"]
+
+[tool.setuptools.package-dir]
+"" = "."
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+

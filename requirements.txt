@@ -1,0 +1,5 @@
+# CMake 3.31 is needed by the simulator's EGL dependency.
+cmake==3.31.10
+
+# Install the model, simulator, dataset, analysis, and test dependencies.
+-e .[model,sim,data,analysis,test]
