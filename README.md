@@ -2,7 +2,7 @@
 
 Reproduction code for a study of numerical integration in frozen SmolVLA on LIBERO.
 
-[Research report](report/integration.pdf) · [Tutorial](docs/Tutorial.md)
+[Research report](report/manuscript.pdf) · [Tutorial](docs/Tutorial.md)
 
 ## Reproduce
 
