@@ -1,4 +1,4 @@
-# FlowProbe
+# Isordyn
 
 Reproduction code for a study of numerical integration in frozen SmolVLA on LIBERO.
 
